@@ -1,0 +1,113 @@
+---
+#
+# NeonFlux Theme - A Modern Glassmorphic Dashboard Experience
+#
+NeonFlux-Theme:
+  # === Core Colors ===
+  primary-color: "#00d9ff" # Electric Cyan - modern & energetic
+  accent-color: "#ff6b9d" # Coral Pink - warm contrast
+  light-primary-color: "#00d9ff"
+  
+  # === Backgrounds ===
+  primary-background-color: "#0f1419" # Deep charcoal
+  secondary-background-color: "rgba(20, 25, 35, 0.85)" # Glassmorphic layer
+  lovelace-background: "linear-gradient(135deg, #0f1419 0%, #1a1f2e 100%)"
+  
+  # === Cards - Glassmorphism Effect ===
+  ha-card-background: "rgba(25, 30, 42, 0.7)" # Semi-transparent with blur
+  paper-card-background-color: "rgba(25, 30, 42, 0.7)"
+  rgb-card-background-color: "rgb(25, 30, 42)"
+  card-background-color: "rgba(25, 30, 42, 0.7)"
+  ha-card-border-radius: "16px" # Rounded modern look
+  ha-card-border-width: "1px"
+  ha-card-border-color: "rgba(0, 217, 255, 0.2)" # Subtle cyan glow
+  ha-card-box-shadow: "0 8px 32px rgba(0, 0, 0, 0.4), 0 0 1px rgba(0, 217, 255, 0.3)"
+  
+  # === Text Colors ===
+  primary-text-color: "#e8eaed" # Crisp white-grey
+  secondary-text-color: "#9aa0a6" # Muted grey
+  text-primary-color: "#ffffff"
+  text-dark-color: "#ffffff"
+  disabled-text-color: "#5f6368"
+  
+  # === Sidebar ===
+  sidebar-background-color: "rgba(15, 20, 25, 0.95)"
+  sidebar-icon-color: "#9aa0a6"
+  sidebar-text-color: "#e8eaed"
+  sidebar-selected-background-color: "rgba(0, 217, 255, 0.15)"
+  sidebar-selected-icon-color: "#00d9ff"
+  sidebar-selected-text-color: "#00d9ff"
+  
+  # === States & Icons ===
+  state-icon-color: "#00d9ff"
+  state-icon-active-color: "#ff6b9d" # Pink when active
+  state-icon-unavailable-color: "#5f6368"
+  paper-item-icon-color: "#9aa0a6"
+  paper-item-icon-active-color: "#ff6b9d"
+  
+  # === Sliders - Gradient Style ===
+  paper-slider-knob-color: "#ffffff"
+  paper-slider-knob-start-color: "#ffffff"
+  paper-slider-pin-color: "#00d9ff"
+  paper-slider-active-color: "linear-gradient(90deg, #00d9ff 0%, #00a8cc 100%)"
+  paper-slider-secondary-color: "#ff6b9d"
+  paper-slider-container-color: "rgba(255, 255, 255, 0.1)"
+  paper-slider-font-color: "#ffffff"
+  ha-slider-background: "rgba(0, 217, 255, 0.2)"
+  
+  # === Switches - Modern Toggle ===
+  switch-checked-color: "#00d9ff"
+  switch-checked-track-color: "rgba(0, 217, 255, 0.5)"
+  switch-checked-button-color: "#ffffff"
+  paper-toggle-button-checked-button-color: "#ffffff"
+  paper-toggle-button-checked-bar-color: "#00d9ff"
+  paper-toggle-button-unchecked-button-color: "#5f6368"
+  paper-toggle-button-unchecked-bar-color: "rgba(95, 99, 104, 0.4)"
+  
+  # === Badges ===
+  label-badge-background-color: "rgba(0, 217, 255, 0.15)"
+  label-badge-text-color: "#00d9ff"
+  label-badge-red: "#ff6b9d"
+  
+  # === Dividers & Lines ===
+  divider-color: "rgba(0, 217, 255, 0.2)"
+  
+  # === Tables ===
+  table-row-background-color: "rgba(25, 30, 42, 0.5)"
+  table-row-alternative-background-color: "rgba(35, 40, 52, 0.5)"
+  
+  # === Dialogs & Overlays ===
+  paper-dialog-background-color: "rgba(20, 25, 35, 0.95)"
+  more-info-header-background: "rgba(0, 217, 255, 0.1)"
+  app-header-background-color: "rgba(15, 20, 25, 0.95)"
+  
+  # === Lists ===
+  paper-listbox-background-color: "rgba(25, 30, 42, 0.8)"
+  
+  # === Code & Markdown ===
+  markdown-code-background-color: "rgba(0, 217, 255, 0.1)"
+  code-editor-background-color: "#1a1f2e"
+  codemirror-property: "#ff6b9d"
+  
+  # === Input Fields ===
+  input-ink-color: "#e8eaed"
+  input-fill-color: "rgba(0, 217, 255, 0.05)"
+  input-disabled-fill-color: "rgba(95, 99, 104, 0.1)"
+  input-label-ink-color: "#9aa0a6"
+  input-disabled-ink-color: "#5f6368"
+  input-dropdown-icon-color: "#00d9ff"
+  input-idle-line-color: "rgba(0, 217, 255, 0.3)"
+  input-hover-line-color: "#00d9ff"
+  
+  # === Custom Additions ===
+  clear-background-color: "transparent"
+  lumo-body-text-color: "#e8eaed"
+  mcg-title-letter-spacing: "0.05em"
+  mini-media-player-base-color: "#00d9ff"
+  mini-media-player-icon-color: "#00d9ff"
+  
+  # === Shadows for Depth ===
+  shadow-elevation-2dp: "0 2px 4px rgba(0, 0, 0, 0.3)"
+  shadow-elevation-4dp: "0 4px 8px rgba(0, 0, 0, 0.4)"
+  shadow-elevation-8dp: "0 8px 16px rgba(0, 0, 0, 0.5)"
+  shadow-elevation-16dp: "0 16px 32px rgba(0, 0, 0, 0.6)"
